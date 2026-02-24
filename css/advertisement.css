@@ -1,0 +1,9 @@
+#advertisement {
+  background: #f9d342;
+  padding: 20px;
+  text-align: center;
+  border-bottom: 3px solid #444;
+}
+#advertisement h2 {
+  color: #222;
+}

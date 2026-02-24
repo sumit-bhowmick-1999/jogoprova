@@ -1,0 +1,9 @@
+#videos {
+  background: #ede7f6;
+  padding: 20px;
+  text-align: center;
+}
+#videos video {
+  border: 3px solid #5e35b1;
+  border-radius: 10px;
+}

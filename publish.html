@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Submit Your Book for Publishing</title>
+<style>
+  body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #0b0b0b, #1a0938, #3b0a64);
+    color: white;
+  }
+
+  .container {
+    max-width: 800px;
+    margin: 70px auto;
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(12px);
+    border-radius: 20px;
+    padding: 40px 50px;
+    box-shadow: 0 0 25px rgba(255, 215, 0, 0.3);
+    border: 2px solid gold;
+  }
+
+  h1 {
+    text-align: center;
+    color: gold;
+    font-family: 'Pristina', cursive;
+    font-size: clamp(28px, 4vw, 42px);
+    margin-bottom: 10px;
+    text-shadow: 0 0 20px rgba(255,215,0,0.8);
+  }
+
+  p {
+    text-align: center;
+    font-size: 15px;
+    margin-bottom: 40px;
+    color: #ddd;
+  }
+
+  label {
+    display: block;
+    font-weight: 600;
+    margin-top: 20px;
+    margin-bottom: 6px;
+    color: gold;
+  }
+
+  input[type="text"],
+  input[type="number"],
+  input[type="tel"],
+  textarea,
+  select {
+    width: 100%;
+    padding: 12px 14px;
+    border: none;
+    border-radius: 10px;
+    font-size: 15px;
+    outline: none;
+    background: rgba(255,255,255,0.1);
+    color: white;
+    transition: 0.3s ease;
+  }
+
+  input:focus, textarea:focus, select:focus {
+    background: rgba(255,255,255,0.2);
+    box-shadow: 0 0 8px gold;
+  }
+
+  textarea {
+    height: 120px;
+    resize: none;
+  }
+
+  .submit-btn {
+    display: block;
+    width: 100%;
+    padding: 15px;
+    background: linear-gradient(90deg, gold, #ffcc00, #ffb400);
+    border: none;
+    border-radius: 50px;
+    color: black;
+    font-size: 18px;
+    font-weight: 600;
+    margin-top: 30px;
+    cursor: pointer;
+    box-shadow: 0 0 20px rgba(255,215,0,0.5);
+    transition: all 0.3s ease-in-out;
+  }
+
+  .submit-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 30px rgba(255,215,0,0.8);
+  }
+
+  @media (max-width: 600px) {
+    .container {
+      padding: 30px 25px;
+    }
+  }
+</style>
+</head>
+<body>
+
+<section class="container">
+  <h1>📚 Submit Your Book for Publishing</h1>
+  <p>Fill out the form below with your book details — our publishing team will get in touch with you shortly.</p>
+
+  <form action="submit_book.php" method="POST" enctype="multipart/form-data">
+    
+    <label for="author">Name of the Author</label>
+    <input type="text" id="author" name="author" placeholder="Enter author name" required>
+
+    <label for="address">Address</label>
+    <textarea id="address" name="address" placeholder="Enter your full address" required></textarea>
+
+    <label for="mobile">Mobile No.</label>
+    <input type="tel" id="mobile" name="mobile" placeholder="Enter your mobile number" required>
+
+   <label>Book Cover Type</label>
+<div style="display:flex; gap:20px; margin-bottom:15px;">
+  <label><input type="checkbox" name="cover[]" value="Hard Board" style="margin-right:8px;"> Hard Board</label>
+  <label><input type="checkbox" name="cover[]" value="Paper Back" style="margin-right:8px;"> Paper Back</label>
+</div>
+
+<label>Print Type</label>
+<div style="display:flex; gap:20px;">
+  <label><input type="checkbox" name="printType[]" value="Colour" style="margin-right:8px;"> Colour</label>
+  <label><input type="checkbox" name="printType[]" value="Black & White" style="margin-right:8px;"> Black & White</label>
+</div>
+
+
+    <label for="pages">Total Pages</label>
+    <input type="number" id="pages" name="pages" placeholder="Enter total number of pages" required>
+
+    <label for="copies">Total Copies to be Published</label>
+    <input type="number" id="copies" name="copies" placeholder="Enter total copies" required>
+
+    <label for="details">Details (Write about your book)</label>
+    <textarea id="details" name="details" placeholder="Describe your book briefly..." required></textarea>
+
+    <button type="submit" class="submit-btn">Submit Details</button>
+  </form>
+
+
+  <a href="index.php" 
+   style="display:inline-block; margin-top:25px; padding:12px 28px; 
+          background:linear-gradient(90deg, gold, #ffcc00, #ffb400); 
+          color:black; font-weight:600; border-radius:50px; 
+          text-decoration:none; box-shadow:0 0 20px rgba(255,215,0,0.5); 
+          transition:all 0.3s ease-in-out;"
+   onmouseover="this.style.transform='scale(1.05)'; this.style.boxShadow='0 0 30px rgba(255,215,0,0.8)';"
+   onmouseout="this.style.transform='scale(1)'; this.style.boxShadow='0 0 20px rgba(255,215,0,0.5)';">
+   ⬅ Back
+</a>
+
+</section>
+
+</body>
+</html>

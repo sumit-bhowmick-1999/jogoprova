@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Order Shipping Policy — Premium UI</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#fbfbfd;
+      --card:#ffffff;
+      --muted:#6b7280;
+      --accent-1: linear-gradient(135deg,#7c3aed 0%, #3b82f6 100%);
+      --glass: rgba(255,255,255,0.6);
+      --shadow: 0 8px 30px rgba(43,52,69,0.08);
+      --radius: 14px;
+    }
+    *{box-sizing: border-box}
+    html,body{height:100%;font-family: 'Poppins', sans-serif;background:var(--bg);color:#0f172a;margin:0}
+    .container{max-width:1100px;margin:36px auto;padding:28px}
+
+    .header{
+      display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:20px
+    }
+    .logo{
+      display:flex;align-items:center;gap:14px
+    }
+    .badge{
+      background:var(--accent-1);-webkit-background-clip:text;background-clip:text;color:transparent;font-weight:800;font-size:20px
+    }
+    .subtle{color:var(--muted);font-size:14px}
+
+    .hero{
+      background: linear-gradient(180deg, rgba(124,58,237,0.06), rgba(59,130,246,0.03));
+      border-radius: var(--radius);box-shadow:var(--shadow);padding:28px;display:grid;grid-template-columns:1fr 320px;gap:24px;align-items:center
+    }
+    .hero h1{margin:0;font-size:26px;color:#0b1220}
+    .hero p{color:var(--muted);margin:10px 0 0}
+
+    .card{
+      background:var(--card);border-radius:12px;padding:18px;box-shadow:0 6px 20px rgba(15,23,42,0.04);
+    }
+
+    .pill{display:inline-flex;gap:8px;align-items:center;padding:8px 12px;border-radius:999px;background:rgba(59,130,246,0.08);color:#1e3a8a;font-weight:600;font-size:13px}
+
+    .stats{display:flex;gap:12px;flex-wrap:wrap;margin-top:12px}
+    .stat{flex:1;min-width:120px;padding:12px;border-radius:10px;background:linear-gradient(180deg, rgba(255,255,255,0.9), rgba(255,255,255,0.7));border:1px solid rgba(15,23,42,0.03)}
+    .stat strong{display:block;font-size:18px}
+    .stat span{font-size:13px;color:var(--muted)}
+
+    /* Timeline */
+    .timeline{margin-top:10px}
+    .timeline-item{display:flex;gap:14px;align-items:flex-start;margin:16px 0}
+    .timeline-item svg{flex-shrink:0}
+    .timeline-item .meta{font-size:13px;color:var(--muted)}
+
+    /* Accordion */
+    .accordion{margin-top:18px}
+    .acc-item{border-radius:12px;border:1px solid rgba(15,23,42,0.05);overflow:hidden}
+    .acc-header{display:flex;justify-content:space-between;align-items:center;padding:14px 16px;cursor:pointer}
+    .acc-body{padding:0 16px 18px;line-height:1.6;color:var(--muted);display:none}
+
+    .flex-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:18px}
+
+    table{width:100%;border-collapse:collapse;margin-top:12px}
+    table th, table td{padding:10px;border-bottom:1px solid rgba(15,23,42,0.04);text-align:left}
+    table th{font-weight:600;background:transparent}
+
+    .cta{display:flex;gap:12px;align-items:center;margin-top:18px}
+    .btn{background:linear-gradient(90deg,#7c3aed,#3b82f6);color:white;padding:11px 16px;border-radius:12px;border:none;cursor:pointer;font-weight:700;box-shadow:0 8px 20px rgba(59,130,246,0.12)}
+    .btn.ghost{background:transparent;border:1px solid rgba(15,23,42,0.06);color:#0b1220;padding:10px 14px}
+
+    footer{margin-top:26px;text-align:center;color:var(--muted);font-size:13px}
+
+    @media (max-width:880px){
+      .hero{grid-template-columns:1fr}
+      .flex-grid{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <section class="hero card">
+      <div>
+        <h1>Shipping & Delivery Policy</h1>
+        <p>
+For International buyers, orders are shipped and delivered through registered international courier companies and/or International speed post only. For domestic buyers, orders are shipped through registered domestic courier companies and /or speed post only. Orders are shipped within 0-7 days or as per the delivery date agreed at the time of order confirmation and delivering of the shipment subject to Courier Company / post office norms. BAGHAJATIN JOGOPROVA FOUNDATION is not liable for any delay in delivery by the courier company / postal authorities and only guarantees to hand over the consignment to the courier company or postal authorities within 0-7 days rom the date of the order and payment or as per the delivery date agreed at the time of order confirmation. Delivery of all orders will be to the address provided by the buyer. Delivery of our services will be confirmed on your mail ID as specified during registration. For any issues in utilizing our services you may contact our helpdesk on 9433083434 or pg@jogoprova.org
+        </p>
+      </div>
+    </section>
+  </div>
+</body>
+</html>
